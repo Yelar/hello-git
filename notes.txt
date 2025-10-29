@@ -1,3 +1,7 @@
 This is notes.txt
 
-Summarize section:
+Summary section:
+Different summary
+
+Insights:
+New insights section
